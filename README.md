@@ -15,6 +15,12 @@
 
 <p align="center"><img src="stats.svg" width="720" alt="Shipped by type"></p>
 
+### Selected work
+
+<p align="center"><img src="work.svg" width="400" alt="Selected work: Whysnap, شغل مظبوط, وراء الآية, Just Simple, تقواي and Reachly"></p>
+
+Every card above is a real screenshot of that project's own live page, in that project's own colours. Links, and the rest of the work, below.
+
 ### Channels
 
 | Channel | What it is | Live |
@@ -22,7 +28,7 @@
 | **Whysnap** | English "why does X happen" science Shorts, animated, one a night | [@WhysnapShorts](https://www.youtube.com/@WhysnapShorts) |
 | **شغل مظبوط · Done Right** | Work-skills Shorts in Arabic and English: a bad message, then the same one fixed on screen | [@shoghlmazboot](https://www.youtube.com/@shoghlmazboot) |
 | **وراء الآية** | Quran stories, one passage per episode, three a week | [@waraaelaya](https://www.youtube.com/@waraaelaya) |
-| **حكاوي خيال** | Drawn Arabic history comics, posted as image carousels | [@istithmar.clips](https://www.tiktok.com/@istithmar.clips) |
+| **حكاوي خيال** | Drawn Arabic history comics, posted as image carousels | tiktok.com/@istithmar.clips — link not verified yet, not linked |
 | **صور كوبليه** | Egyptian shaabi lyrics animated on screen, line by line | ran Dec 6–10, 2026 |
 
 ### Sites and brands
