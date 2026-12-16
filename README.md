@@ -17,9 +17,14 @@
 
 ### Selected work
 
-<p align="center"><img src="work.svg" width="400" alt="Selected work: Whysnap, شغل مظبوط, وراء الآية, Just Simple, تقواي and Reachly"></p>
+<p align="center"><a href="https://www.youtube.com/@WhysnapShorts"><img src="cards/whysnap.svg" width="400" alt="Whysnap - science Shorts"></a></p>
+<p align="center"><a href="https://www.youtube.com/@shoghlmazboot"><img src="cards/shoghl.svg" width="400" alt="شغل مظبوط · Done Right - work-skills Shorts"></a></p>
+<p align="center"><a href="https://www.youtube.com/@waraaelaya"><img src="cards/waraa.svg" width="400" alt="وراء الآية - Quran stories"></a></p>
+<p align="center"><a href="https://just-simplee.myshopify.com"><img src="cards/justsimple.svg" width="400" alt="Just Simple - Shopify storefront"></a></p>
+<p align="center"><a href="https://taqwayy-app.pages.dev"><img src="cards/taqwayy.svg" width="400" alt="تقواي · Taqwayy - cooking course platform"></a></p>
+<p align="center"><a href="https://reachly-studio.pages.dev"><img src="cards/reachly.svg" width="400" alt="Reachly - creative studio site"></a></p>
 
-Every card above is a real screenshot of that project's own live page, in that project's own colours. Links, and the rest of the work, below.
+Each card opens that project. The pictures are screenshots of those live pages, in their own colours. The full list with links is below.
 
 ### Channels
 
