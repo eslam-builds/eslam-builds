@@ -26,7 +26,7 @@
 <p align="center"><a href="https://taqwayy-app.pages.dev"><img src="cards/cards/taqwayy.svg" width="400" alt="تقواي · Taqwayy - cooking course platform"></a></p>
 <p align="center"><a href="https://reachly-studio.pages.dev"><img src="cards/cards/reachly.svg" width="400" alt="Reachly - creative studio site"></a></p>
 
-Each card opens that project. The pictures are screenshots of those live pages, in their own colours. The full list with links is below.
+Most cards open the project. The pictures are the project's own screenshots and artwork, in its own colours. The full list with links is below.
 
 <p align="center"><a href="https://www.tiktok.com/@istithmar.clips"><img src="cards/cards/hakawi-khayal.svg" width="400" alt="حكاوي خيال"></a></p>
 
