@@ -28,6 +28,14 @@
 
 Each card opens that project. The pictures are screenshots of those live pages, in their own colours. The full list with links is below.
 
+<p align="center"><a href="https://www.tiktok.com/@istithmar.clips"><img src="cards/cards/hakawi-khayal.svg" width="400" alt="حكاوي خيال"></a></p>
+
+<p align="center"><a href="https://memories-factory.pages.dev"><img src="cards/cards/memories-factory.svg" width="400" alt="Memories Factory"></a></p>
+
+<p align="center"><a href="https://www.instagram.com/zapstore.eg"><img src="cards/cards/zap.svg" width="400" alt="Zap"></a></p>
+
+<p align="center"><img src="cards/cards/soor-koblet.svg" width="400" alt="صور كوبليه"></p>
+
 ### Channels
 
 | Channel | What it is | Live |
