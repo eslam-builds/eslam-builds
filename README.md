@@ -11,6 +11,8 @@
 <img src="https://img.shields.io/badge/Shopify_Liquid-1b0d11?style=flat-square&logo=shopify&logoColor=ff2d3f" alt="Shopify">
 </p>
 
+<p align="center"><a href="https://www.instagram.com/eslam.builds/">Instagram · @eslam.builds</a></p>
+
 <p align="center"><img src="worklog.svg" width="720" alt="Recent work: what shipped, and when"></p>
 
 <p align="center"><img src="stats.svg" width="720" alt="Shipped by type"></p>
