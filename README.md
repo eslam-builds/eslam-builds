@@ -1,8 +1,6 @@
-<div align="center">
-<img src="banner.svg" width="720" alt="eslam builds — designer &amp; builder, shipping with AI">
-</div>
+<p align="center"><img src="banner.svg" width="720" alt="eslam builds — designer &amp; builder, shipping with AI"></p>
 
-<div align="center">
+<p align="center">
 <img src="https://img.shields.io/badge/JavaScript-1b0d11?style=flat-square&logo=javascript&logoColor=ff2d3f" alt="JavaScript">
 <img src="https://img.shields.io/badge/Python-1b0d11?style=flat-square&logo=python&logoColor=ff2d3f" alt="Python">
 <img src="https://img.shields.io/badge/Node.js-1b0d11?style=flat-square&logo=nodedotjs&logoColor=ff2d3f" alt="Node.js">
@@ -11,11 +9,11 @@
 <img src="https://img.shields.io/badge/Cloudflare_Pages-1b0d11?style=flat-square&logo=cloudflare&logoColor=ff2d3f" alt="Cloudflare Pages">
 <img src="https://img.shields.io/badge/Supabase-1b0d11?style=flat-square&logo=supabase&logoColor=ff2d3f" alt="Supabase">
 <img src="https://img.shields.io/badge/Shopify_Liquid-1b0d11?style=flat-square&logo=shopify&logoColor=ff2d3f" alt="Shopify">
-</div>
+</p>
 
-<img src="worklog.svg" width="720" alt="Recent work: what shipped, and when">
+<p align="center"><img src="worklog.svg" width="720" alt="Recent work: what shipped, and when"></p>
 
-<img src="stats.svg" width="720" alt="Shipped by type">
+<p align="center"><img src="stats.svg" width="720" alt="Shipped by type"></p>
 
 ### Channels
 
@@ -38,4 +36,4 @@
 | **Just Simple** | Shopify storefront theme: size guides on real photos, quick view, reviews, buy-it-now | [just-simplee](https://just-simplee.myshopify.com) |
 | **Zap** | Single-file store prototype for a clothing brand: Arabic and English, filters, cart | [@zapstore.eg](https://www.instagram.com/zapstore.eg) |
 
-<div align="center"><sub>Cairo, Egypt · Arabic and English · built and shipped with AI</sub></div>
+<p align="center"><sub>Cairo, Egypt · Arabic and English · built and shipped with AI</sub></p>
